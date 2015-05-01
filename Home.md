@@ -1,7 +1,9 @@
-simple mod without a lot of background processing, only relies on default game
+Simple mod without a lot of background processing. Relies only on default game.
 
 ###mover: 
-- automation of harvesting/planting tasks with mover. Harvest trees or plants, replant them... or just dig a hole. Area of operation is limited to radius 5. 
+- automation of harvesting/planting tasks with mover. Harvest trees or plants, replant them... or just dig a hole.
+- it can put nodes into or take them from chests. Area of operation is limited to radius 5. 
+- more interesting operation since it requires a nearby chest with a fuel.
 - respects protection of nodes
 - localized player/objects teleportation with mover
 
