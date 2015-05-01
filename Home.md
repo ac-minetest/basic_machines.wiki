@@ -8,7 +8,7 @@ Simple mod without a lot of background processing. Relies only on default game.
 - respects protection of nodes
 - localized player/objects teleportation with mover
 
-![mover1](46.150.46.241/mover1.jpg)
+![mover1](http://ac92.mooo.com/mover1.jpg)
 
 ###keypad: 
 - puncheable button that can activate machines (repeatedly too). Can be password protected as well
