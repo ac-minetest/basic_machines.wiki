@@ -18,3 +18,9 @@ Simple mod without a lot of background processing. Relies only on default game.
 - puncheable button that can activate machines (repeatedly too). Can be password protected as well
 - partial compatibility with mesecons mod
 - respects protection of nodes
+
+####Images
+1. Locked door opens after punch of keypad
+![mover1](https://github.com/ac-minetest/media/blob/master/basic_machines/keypad1.jpg)
+2. Keypad setup, with empy password anyone can use it just by punching
+![mover1](https://github.com/ac-minetest/media/blob/master/basic_machines/keypad2.jpg)
