@@ -33,4 +33,4 @@ Basic_machines is a lightweight minetest automation mod without a lot of backgro
 ![distributor1](https://github.com/ac-minetest/media/blob/master/basic_machines/distributor1.jpg)
 
 2.Distributor passing signal from keypad onto 2 lights
-![distributor1](https://github.com/ac-minetest/media/blob/master/basic_machines/distributor1.jpg)
+![distributor1](https://github.com/ac-minetest/media/blob/master/basic_machines/distributor2.jpg)
