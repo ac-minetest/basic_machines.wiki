@@ -24,3 +24,13 @@ Basic_machines is a lightweight minetest automation mod without a lot of backgro
 ![mover1](https://github.com/ac-minetest/media/blob/master/basic_machines/keypad1.jpg)
 2. Keypad setup, with empty password anyone can use it just by punching
 ![mover1](https://github.com/ac-minetest/media/blob/master/basic_machines/keypad2.jpg)
+
+###distributor:
+
+-can pass input signal to up to 2 outputs
+-can negate signal
+1. Distributor setup (2 lights as output), input is keypad
+![distributor1](https://github.com/ac-minetest/media/blob/master/basic_machines/distributor1.jpg)
+
+2.Distributor passing signal from keypad onto 2 lights
+![distributor1](https://github.com/ac-minetest/media/blob/master/basic_machines/distributor1.jpg)
