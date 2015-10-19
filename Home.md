@@ -41,14 +41,17 @@ Basic_machines is a lightweight minetest automation mod without a lot of backgro
 - as a response it can activate machines
 
 ![detector1](https://github.com/ac-minetest/media/blob/master/basic_machines/detector1.jpg)
+![detector2](https://github.com/ac-minetest/media/blob/master/basic_machines/detector2.jpg)
 
 ###recycler: 
 - will give you back ingredients used to create item with some loss
 - requires lot of fuel for operation
 
 ![recycler1](https://github.com/ac-minetest/media/blob/master/basic_machines/recycler1.jpg)
+![recycler2](https://github.com/ac-minetest/media/blob/master/basic_machines/recycler2.jpg)
 
 ###power outlet:
 - powers machines using technic electric power
 
 ![outlet1](https://github.com/ac-minetest/media/blob/master/basic_machines/outlet1.jpg)
+![outlet2](https://github.com/ac-minetest/media/blob/master/basic_machines/outlet2.jpg)
