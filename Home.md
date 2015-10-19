@@ -19,6 +19,7 @@ Basic_machines is a lightweight minetest automation mod without a lot of backgro
 - partial compatibility with mesecons mod
 - respects protection of nodes
 
+
 ####Images
 1. Whole field will be harvested upon punch of a mover
 ![mover1](https://github.com/ac-minetest/media/blob/master/basic_machines/keypad1.jpg)
@@ -34,3 +35,20 @@ Basic_machines is a lightweight minetest automation mod without a lot of backgro
 
 2.Distributor passing signal from bottom distributor onto 2 movers
 ![distributor1](https://github.com/ac-minetest/media/blob/master/basic_machines/distributor2.jpg)
+
+###detector:
+- can detect nodes, players or objects
+- as a response it can activate machines
+
+![detector1](https://github.com/ac-minetest/media/blob/master/basic_machines/detector1.jpg)
+
+###recycler: 
+- will give you back ingredients used to create item with some loss
+- requires lot of fuel for operation
+
+![recycler1](https://github.com/ac-minetest/media/blob/master/basic_machines/recycler1.jpg)
+
+###power outlet:
+- powers machines using technic electric power
+
+![outlet1](https://github.com/ac-minetest/media/blob/master/basic_machines/outlet1.jpg)
