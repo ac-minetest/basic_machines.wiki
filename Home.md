@@ -9,9 +9,9 @@ Basic_machines is a lightweight minetest automation mod without a lot of backgro
 - localized player/objects teleportation with mover
 
 ####Images
-1.Tree taken from chest and planted on ground with a punch of keypad
+1.Mover
 ![mover1](https://github.com/ac-minetest/media/blob/master/basic_machines/mover1.jpg)
-2.Setup of mover with coordinates, it will only take sapling from chest
+2.Setup of mover used in harvesting a wheat field
 ![mover2](https://github.com/ac-minetest/media/blob/master/basic_machines/mover2.jpg)
 
 ###keypad: 
@@ -20,7 +20,7 @@ Basic_machines is a lightweight minetest automation mod without a lot of backgro
 - respects protection of nodes
 
 ####Images
-1. Locked door opens after punch of keypad
+1. Whole field will be harvested upon punch of a mover
 ![mover1](https://github.com/ac-minetest/media/blob/master/basic_machines/keypad1.jpg)
 2. Keypad setup, with empty password anyone can use it just by punching
 ![mover1](https://github.com/ac-minetest/media/blob/master/basic_machines/keypad2.jpg)
@@ -29,8 +29,8 @@ Basic_machines is a lightweight minetest automation mod without a lot of backgro
 
 -can pass input signal to up to 2 outputs
 -can negate signal
-1. Distributor setup (2 lights as output), input is keypad
+1. Distributor setup (2 movers as output), input is another distributor
 ![distributor1](https://github.com/ac-minetest/media/blob/master/basic_machines/distributor1.jpg)
 
-2.Distributor passing signal from keypad onto 2 lights
+2.Distributor passing signal from bottom distributor onto 2 movers
 ![distributor1](https://github.com/ac-minetest/media/blob/master/basic_machines/distributor2.jpg)
