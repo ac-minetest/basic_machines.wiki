@@ -1,6 +1,6 @@
 ##Mover
 
-Mover is used to move stuff (nodes, players, objects) around.
+Mover is used to move stuff (nodes, players, objects) around. You can make long range teleports ( up to 110 blocks ) or elevator ( up to 9900 blocks up or down).
 
 ###crafting
 
