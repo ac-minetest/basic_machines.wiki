@@ -83,13 +83,6 @@ Basic_machines is a lightweight minetest automation/logic building mod without a
 ![detector1](https://github.com/ac-minetest/media/blob/master/basic_machines/detector1.jpg)
 ![detector2](https://github.com/ac-minetest/media/blob/master/basic_machines/detector2.jpg)
 
-###recycler: 
-- will give you back ingredients used to create item with some loss
-- requires fuel/battery for operation
-
-![recycler1](https://github.com/ac-minetest/media/blob/master/basic_machines/recycler1.jpg)
-![recycler2](https://github.com/ac-minetest/media/blob/master/basic_machines/recycler2.jpg)
-
 ###battery
 - powers machines using builting power generator, its upgradable for larger capacity and power output
 - you can use any furnace fuel to generate power or special power cells, provided by separate generator block
@@ -101,6 +94,20 @@ Basic_machines is a lightweight minetest automation/logic building mod without a
 ###generator
 - slowly (1 per 20 seconds) generates power cells, used in recharging battery
 - with upgrades it generates better power cells (upgrade 20: power blocks, upgrade 99: power rods)
+
+###recycler: 
+- will give you back ingredients used to create item with some loss
+- requires fuel/battery for operation
+
+![recycler1](https://github.com/ac-minetest/media/blob/master/basic_machines/recycler1.jpg)
+![recycler2](https://github.com/ac-minetest/media/blob/master/basic_machines/recycler2.jpg)
+
+###grinder: 
+- processes materials for more efficient mining
+- can grind metals/mese/diamond to dust, can grind cobble->gravel->dirt or stone->sand
+
+###autocrafter: 
+- automate crafting by just providing materials
 
 ###enviroment block
 - can set up physics for players near it. Ordinary players are limited, admin has no limits and can set skybox as well
