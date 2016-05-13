@@ -88,30 +88,42 @@ Basic_machines is a lightweight minetest automation/logic building mod without a
 - you can use any furnace fuel to generate power or special power cells, provided by separate generator block
 - if you put furnace on top of battery and activate it, furnace will run without needing any other fuel. By upgrading battery furnace will additionaly gain smelting speed boost
 
-![outlet1](https://github.com/ac-minetest/media/blob/master/basic_machines/outlet1.jpg)
-![outlet2](https://github.com/ac-minetest/media/blob/master/basic_machines/outlet2.jpg)
+1. battery
+![keypad1](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/battery_1.jpg)
 
 ###generator
 - slowly (1 per 20 seconds) generates power cells, used in recharging battery
 - with upgrades it generates better power cells (upgrade 20: power blocks, upgrade 99: power rods)
 
+1. generator
+![keypad1](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/generator.jpg)
+
 ###recycler: 
 - will give you back ingredients used to create item with some loss
 - requires fuel/battery for operation
 
-![recycler1](https://github.com/ac-minetest/media/blob/master/basic_machines/recycler1.jpg)
-![recycler2](https://github.com/ac-minetest/media/blob/master/basic_machines/recycler2.jpg)
+1. recycler
+![keypad1](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/recycler.jpg)
 
 ###grinder: 
 - processes materials for more efficient mining
 - can grind metals/mese/diamond to dust, can grind cobble->gravel->dirt or stone->sand
 
+1. grinder
+![keypad1](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/grinder.jpg)
+
 ###autocrafter: 
 - automate crafting by just providing materials
+
+1. autocrafter
+![keypad1](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/autocrafter.jpg)
 
 ###enviroment block
 - can set up physics for players near it. Ordinary players are limited, admin has no limits and can set skybox as well
 - can set move speed, jump speed, gravity, sneak
+
+1. enviro
+![keypad1](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/enviro.jpg)
 
 ###ball spawner
 - spawns a ball
@@ -119,3 +131,6 @@ Basic_machines is a lightweight minetest automation/logic building mod without a
 - balls can be moved around with mover in object mode
 - if ball hits an active block it will activate it
 - if ball hits other block it will bounce off it
+
+1. ball spawner
+![keypad1](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/ball_spawner.jpg)
