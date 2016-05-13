@@ -1,0 +1,11 @@
+##Distributor
+
+Distributor is used to better organize how your machines work together.
+
+###crafting
+
+![distributor](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/mover/distributor_craft.jpg)
+
+###setup
+
+###use
