@@ -39,8 +39,6 @@ Basic_machines is a lightweight minetest automation/logic building mod without a
 - partial compatibility with mesecons mod (you can activate mesecon blocks)
 - respects protection of nodes
 
-
-####Images
 1. Keypad working as a keyboard with signs_lib as a monitor
 ![keypad1](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/keypad_1.jpg)
 2. Keypad can be used to activate other machines, here it opens/closes door
@@ -56,24 +54,23 @@ Basic_machines is a lightweight minetest automation/logic building mod without a
 - it needs battery nearby to work, required power depends move distance and type of operation
 - respects protection of nodes
 
-
-
-####Images
 1. Mover can be used to harvest farms and insert harvest into chest
 ![keypad1](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/mover_1.jpg)
 2. Mover is used to plant flowers from chest onto field
 ![keypad2](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/mover_2.jpg)
+
 
 ###distributor:
 
 - can pass input signal to up to 16 outputs, with optional delay
 - can negate signal (NOT gate)
 - can filter signal (only transmit OFF or only ON)
-1. Distributor setup (2 movers as output), input is another distributor
-![distributor1](https://github.com/ac-minetest/media/blob/master/basic_machines/distributor1.jpg)
 
-2.Distributor passing signal from bottom distributor onto 2 movers
-![distributor1](https://github.com/ac-minetest/media/blob/master/basic_machines/distributor2.jpg)
+1. Distributor can be used to activate many ( up to 16 ) targets at once. Here one distributor controls
+16 pixels on 4x4 screen display
+![keypad1](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/distributor_1.jpg)
+2. Here 2 distributors open door and turn on the light, then after delay the door closes and light turns off.
+![keypad2](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/distributor_2.jpg)
 
 ###detector:
 - can detect nodes, players, objects, text on nodes, light levels
@@ -81,8 +78,10 @@ Basic_machines is a lightweight minetest automation/logic building mod without a
 - as a response it can activate machines or pass name of detected objects to keypad
 - has ability to filter output signal ( only OFF, only ON or only activate if state changes)
 
-![detector1](https://github.com/ac-minetest/media/blob/master/basic_machines/detector1.jpg)
-![detector2](https://github.com/ac-minetest/media/blob/master/basic_machines/detector2.jpg)
+1. Here detector reads the source node (1) and passes detected node name to keypad (2)
+![keypad1](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/detector_1.jpg)
+2. Detector working as a logic OR gate, detecting when at least one of two doors (1,1) is open and activating light (2)
+![keypad2](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/detector_2.jpg)
 
 ###battery
 - powers machines using builting power generator, its upgradable for larger capacity and power output
