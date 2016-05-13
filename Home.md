@@ -14,17 +14,21 @@ Basic_machines is a lightweight minetest automation/logic building mod without a
 
 4 detector
 
-5 recycler
+5 battery
 
-6 battery
-
-7 generator
+6 generator
 
 ###Extra nodes:
 
-8 enviroment block
+7 recycler
 
-9 ball spawner
+8 grinder
+
+9 autocrafter
+
+10 enviroment block
+
+11 ball spawner
 
 
 ##BASIC OVERVIEW
