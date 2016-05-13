@@ -21,7 +21,7 @@ This will allow for simple harvesting or simple digging. For more advanced opera
 
 ![mover setup](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/mover/mover_setup_1.jpg)
 
-- source1,source2 : represent 2 opposing points in world defining rectangle source area. For explanation of coordinates see keypad help (section "Setup by right click"). Mover will take stuff from source area.
+- source1,source2 : represent 2 opposing points in world defining rectangle source area. For explanation of coordinates see [keypad](https://github.com/ac-minetest/basic_machines/wiki/keypad) help (section "Setup by right click"). Mover will take stuff from source area.
 
 - dropdown lists represent inventories of source/target nodes.
 
