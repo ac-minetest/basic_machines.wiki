@@ -4,6 +4,8 @@ Basic_machines is a lightweight minetest automation/logic building mod without a
 
 ##LIST OF MACHINES
 
+###Basic nodes
+
 1 keypad
 
 2 mover
@@ -18,7 +20,7 @@ Basic_machines is a lightweight minetest automation/logic building mod without a
 
 7 generator
 
-###Extra blocks:
+###Extra nodes:
 
 8 enviroment block
 
