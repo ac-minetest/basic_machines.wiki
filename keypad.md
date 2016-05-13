@@ -1,6 +1,6 @@
 ##Keypad
 
-Keypad is basic way to activate other nodes ( machines ). It can also be used for writing on other nodes or changing filter settings in mover/detector.
+Keypad is basic way to activate other nodes ( machines ). It can also be used for writing on other nodes, playing sound or changing filter settings in mover/detector.
 
 ***
 
@@ -45,4 +45,6 @@ Right after placing keypad punch it and follow instructions that appear in **cha
 
 4. **displaying messages to nearby players** ( up to 5 blocks around keypad's target ): set text to "!text". Upon activation player will see "text" in their chat.
 
-5. advanced **text replacement** : Suppose keypad A is set with text "@some @. text @!" and keypad B is set with text "insertion". Suppose we target A with B and activate B. Then text of keypad A will be set to "some insertion. text insertion!" insertion"
+5. **playing sound** to nearby players : set text to "$sound_name"
+
+6. advanced **text replacement** : Suppose keypad A is set with text "@some @. text @!" and keypad B is set with text "insertion". Suppose we target A with B and activate B. Then text of keypad A will be set to "some insertion. text insertion!" insertion"
