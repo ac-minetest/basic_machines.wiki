@@ -72,7 +72,9 @@ Basic_machines is a lightweight minetest automation/logic building mod without a
 
 ###detector:
 - can detect nodes, players, objects, text on nodes, light levels
+- can detect nodes in 2 positions at once and perform OR, AND operation
 - as a response it can activate machines or pass name of detected objects to keypad
+- has ability to filter output signal ( only OFF, only ON or only activate if state changes)
 
 ![detector1](https://github.com/ac-minetest/media/blob/master/basic_machines/detector1.jpg)
 ![detector2](https://github.com/ac-minetest/media/blob/master/basic_machines/detector2.jpg)
