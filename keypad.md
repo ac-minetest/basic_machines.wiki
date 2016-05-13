@@ -2,17 +2,24 @@
 
 Keypad is basic way to activate other nodes ( machines ). It can also be used for writing on other nodes or changing filter settings in mover/detector.
 
+***
+
 ###crafting
 
 ![keypad](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/keypad/keypad_craft.jpg)
 
+***
+
 ###setup
+
 Uses setup by punch or right click and enter coordinates/advanced settings.
-Setup by punch:
+
+**Setup by punch**:
+
 1. punch keypad
 2. punch target
 
-Setup by right click :
+**Setup by right click**:
 
 ![keypad setup](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/keypad/keypad_setup_1.jpg)
 
@@ -23,6 +30,6 @@ Setup by right click :
 
 - 1=OFF/2=ON/3=TOGGLE control the way how target node is activated
 
-
+***
 
 ###use
