@@ -41,10 +41,10 @@ Basic_machines is a lightweight minetest automation/logic building mod without a
 
 
 ####Images
-1. Whole field will be harvested upon punch of a keypad
-![mover1](https://github.com/ac-minetest/media/blob/master/basic_machines/keypad1.jpg)
-2. Keypad setup, with empty password anyone can use it just by punching
-![mover1](https://github.com/ac-minetest/media/blob/master/basic_machines/keypad2.jpg)
+1. Keypad working as a keyboard with signs_lib as a monitor
+![keypad1](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/keypad_1.jpg)
+2. Keypad can be used to activate other machines, here it opens/closes door
+![keypad2](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/keypad_2.jpg)
 
 ###mover: 
 - automation of harvesting/planting tasks with mover. Harvest trees or plants, replant them... or just dig a hole.
