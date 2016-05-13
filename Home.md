@@ -41,7 +41,7 @@ Basic_machines is a lightweight minetest automation/logic building mod without a
 - partial compatibility with mesecons mod (you can activate mesecon blocks)
 - respects protection of nodes
 
-1. Keypad working as a keyboard with signs_lib as a monitor
+1. Keypad working as a keyboard with sing (signs_lib) used as display device
 ![keypad1](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/keypad_1.jpg)
 2. Keypad can be used to activate other machines, here it opens/closes door
 ![keypad2](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/keypad_2.jpg)
