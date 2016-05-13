@@ -52,3 +52,5 @@ This will allow for simple harvesting or simple digging. For more advanced opera
 - inventory: useful for moving items between two nodes with inventories. You must select inventories from inventory list dropdown right to source/target fields in setup. This mode has energy cost 10% of original operation. When no filter is set mover will pick first item to move it finds.
 
 - transport: useful if you want to move nodes complete with metadata and all settings. Also, full rectangle source area will be moved parallel in world ( not just into 1 point ). If you set reverse 2/3 you can force move into 1 point.
+
+3. **elevator** place mover in object mode and set source/target positions right above/below mover. To be able to set it up you need to place 1 diamond block in mover upgrade inventory for every 100 nodes. In elevator mode mover requires no battery.
