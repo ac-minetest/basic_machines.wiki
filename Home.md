@@ -1,3 +1,7 @@
+##BASIC MACHINES
+
+Basic_machines is a lightweight minetest automation/logic building mod without a lot of background processing. Relies only on default game.
+
 ##LIST OF MACHINES
 
 1 keypad
@@ -20,7 +24,6 @@
 
 
 ##BASIC OVERVIEW
-Basic_machines is a lightweight minetest automation mod without a lot of background processing. Relies only on default game.
 
 ###mover: 
 - automation of harvesting/planting tasks with mover. Harvest trees or plants, replant them... or just dig a hole.
