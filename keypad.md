@@ -33,3 +33,7 @@ Uses setup by punch or right click and enter coordinates/advanced settings.
 ***
 
 ###use
+
+Just punch ( left click ) keypad, then the target block will be activated.
+
+** keyboard **: to use keypad as keyboard for text input write @ in text field and set any password. Next time keypad is used it will work as text input device.
