@@ -18,17 +18,19 @@ Basic_machines is a lightweight minetest automation/logic building mod without a
 
 6 [generator](https://github.com/ac-minetest/basic_machines/wiki/generator)
 
+7 [clock generator](https://github.com/ac-minetest/basic_machines/wiki/clockgen)
+
 ###Extra nodes:
 
-7 [recycler](https://github.com/ac-minetest/basic_machines/wiki/recycler)
+8 [recycler](https://github.com/ac-minetest/basic_machines/wiki/recycler)
 
-8 [grinder](https://github.com/ac-minetest/basic_machines/wiki/grinder)
+9 [grinder](https://github.com/ac-minetest/basic_machines/wiki/grinder)
 
-9 [autocrafter](https://github.com/ac-minetest/basic_machines/wiki/autocrafter)
+10 [autocrafter](https://github.com/ac-minetest/basic_machines/wiki/autocrafter)
 
-10 [enviroment block](https://github.com/ac-minetest/basic_machines/wiki/enviro)
+11 [enviroment block](https://github.com/ac-minetest/basic_machines/wiki/enviro)
 
-11 [ball spawner](https://github.com/ac-minetest/basic_machines/wiki/ball_spawner)
+12 [ball spawner](https://github.com/ac-minetest/basic_machines/wiki/ball_spawner)
 
 
 ##BASIC OVERVIEW
@@ -100,6 +102,12 @@ Basic_machines is a lightweight minetest automation/logic building mod without a
 
 1. generator
 ![keypad1](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/generator.jpg)
+
+###clock generator
+- once per 5 seconds it activates the machine on top of it
+
+1. clock generator
+![keypad1](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/clockgen.jpg)
 
 ###recycler: 
 - will give you back ingredients used to create item with some loss
