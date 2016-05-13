@@ -1,6 +1,6 @@
 ##BASIC MACHINES
 
-Basic_machines is a lightweight minetest automation/logic building mod without a lot of background processing. Relies only on default game.
+Basic_machines is a lightweight minetest automation/logic building mod without a lot of background processing. Depends only on default game (minetest 0.4.14 +).
 
 ##LIST OF MACHINES
 
