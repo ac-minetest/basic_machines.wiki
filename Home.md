@@ -2,11 +2,14 @@ Basic_machines is a lightweight minetest automation mod without a lot of backgro
 
 ###mover: 
 - automation of harvesting/planting tasks with mover. Harvest trees or plants, replant them... or just dig a hole.
-- it can put nodes into or take them from chests. 
-- it can work over larger area, limited to radius 5. 
-- more interesting operation since it requires a nearby chest with a fuel.
+- it can put nodes into or take them from chests
+- it can move items between 2 nodes with inventory ( for example from furnace to chest)
+- it can work over larger area, limited to radius 10. With upgrading radius increases up to 110.
+- it can move players or objects (instantaneous teleport or slow glide)
+- it can reverse direction of move or only move specific things ( filter )
+- it needs battery nearby to work, required power depends move distance and type of operation
 - respects protection of nodes
-- localized player/objects teleportation with mover
+
 
 ####Images
 1.Mover
@@ -15,8 +18,9 @@ Basic_machines is a lightweight minetest automation mod without a lot of backgro
 ![mover2](https://github.com/ac-minetest/media/blob/master/basic_machines/mover2.jpg)
 
 ###keypad: 
-- puncheable button that can activate machines (repeatedly too). Can be password protected as well
-- partial compatibility with mesecons mod
+- puncheable button that can activate machines (repeatedly too), can be used as keyboard, to change labels on blocks, chat to nearby players or change filters in other machines.
+- Can be password protected as well
+- partial compatibility with mesecons mod (you can activate mesecon blocks)
 - respects protection of nodes
 
 
@@ -28,8 +32,9 @@ Basic_machines is a lightweight minetest automation mod without a lot of backgro
 
 ###distributor:
 
--can pass input signal to up to 2 outputs
--can negate signal
+-can pass input signal to up to 16 outputs, with optional delay
+-can negate signal (NOT gate)
+-can filter signal (only transmit OFF or only ON)
 1. Distributor setup (2 movers as output), input is another distributor
 ![distributor1](https://github.com/ac-minetest/media/blob/master/basic_machines/distributor1.jpg)
 
@@ -37,21 +42,31 @@ Basic_machines is a lightweight minetest automation mod without a lot of backgro
 ![distributor1](https://github.com/ac-minetest/media/blob/master/basic_machines/distributor2.jpg)
 
 ###detector:
-- can detect nodes, players or objects
-- as a response it can activate machines
+- can detect nodes, players, objects, text on nodes, light levels
+- as a response it can activate machines or pass name of detected objects to keypad
 
 ![detector1](https://github.com/ac-minetest/media/blob/master/basic_machines/detector1.jpg)
 ![detector2](https://github.com/ac-minetest/media/blob/master/basic_machines/detector2.jpg)
 
 ###recycler: 
 - will give you back ingredients used to create item with some loss
-- requires lot of fuel for operation
+- requires fuel/battery for operation
 
 ![recycler1](https://github.com/ac-minetest/media/blob/master/basic_machines/recycler1.jpg)
 ![recycler2](https://github.com/ac-minetest/media/blob/master/basic_machines/recycler2.jpg)
 
-###power outlet:
-- powers machines using technic electric power
+###battery
+- powers machines using builting power generator, its upgradable for larger capacity and power output
+- you can use any furnace fuel to generate power or special power cells, provided by separate generator block
+- if you put furnace on top of battery and activate it, furnace will run without needing any other fuel. By upgrading battery furnace will additionaly gain smelting speed boost
 
 ![outlet1](https://github.com/ac-minetest/media/blob/master/basic_machines/outlet1.jpg)
 ![outlet2](https://github.com/ac-minetest/media/blob/master/basic_machines/outlet2.jpg)
+
+###generator
+- slowly (1 per 20 seconds) generates power cells, used in recharging battery
+- with upgrades it generates better power cells (upgrade 20: power blocks, upgrade 99: power rods)
+
+###enviroment block
+- can set up physics for players near it. Ordinary players are limited, admin has no limits and can set skybox as well
+- can set move speed, jump speed, gravity, sneak
