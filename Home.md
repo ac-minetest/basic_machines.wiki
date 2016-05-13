@@ -18,6 +18,8 @@ Basic_machines is a lightweight minetest automation/logic building mod without a
 
 7 generator
 
+###Extra blocks:
+
 8 enviroment block
 
 9 ball spawner
