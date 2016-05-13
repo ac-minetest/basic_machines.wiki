@@ -40,4 +40,6 @@ Uses setup by punch or right click and enter coordinates/advanced settings.
 
 3. **keyboard** : to use keypad as keyboard for text input write "@" in "text" field and set any password. Next time keypad is used it will work as text input device.
 
-4. advanced **text replacement** : Suppose keypad A is set with text "@some @. text @!" and keypad B is set with text "insertion". Suppose we target A with B and activate B. Then text of keypad A will be set to "some insertion. text insertion!" insertion"
+4. **displaying messages to nearby players** ( up to 5 blocks around keypad's target ): set text to "!text". Upon activation player will see "text" in their chat.
+
+5. advanced **text replacement** : Suppose keypad A is set with text "@some @. text @!" and keypad B is set with text "insertion". Suppose we target A with B and activate B. Then text of keypad A will be set to "some insertion. text insertion!" insertion"
