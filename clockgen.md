@@ -1,6 +1,6 @@
 ##Clock generator
 
-Clock generator is the only active block ( besides generator ). Can be used to continuously activate machines.
+Clock generator is the only active block ( besides generator ). Can be used to continuously activate machine placed on top of it.
 
 ###crafting
 
