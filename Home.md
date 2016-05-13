@@ -6,29 +6,29 @@ Basic_machines is a lightweight minetest automation/logic building mod without a
 
 ###Basic nodes
 
-1 keypad
+1 [keypad](https://github.com/ac-minetest/basic_machines/wiki/keypad)
 
-2 mover
+2 [mover](https://github.com/ac-minetest/basic_machines/wiki/mover)
 
-3 distributor
+3 [distributor](https://github.com/ac-minetest/basic_machines/wiki/distributor)
 
-4 detector
+4 [detector](https://github.com/ac-minetest/basic_machines/wiki/detector)
 
-5 battery
+5 [battery](https://github.com/ac-minetest/basic_machines/wiki/battery)
 
-6 generator
+6 [generator](https://github.com/ac-minetest/basic_machines/wiki/generator)
 
 ###Extra nodes:
 
-7 recycler
+7 [recycler](https://github.com/ac-minetest/basic_machines/wiki/recycler)
 
-8 grinder
+8 [grinder](https://github.com/ac-minetest/basic_machines/wiki/grinder)
 
-9 autocrafter
+9 [autocrafter](https://github.com/ac-minetest/basic_machines/wiki/autocrafter)
 
-10 enviroment block
+10 [enviroment block](https://github.com/ac-minetest/basic_machines/wiki/enviro)
 
-11 ball spawner
+11 [ball spawner](https://github.com/ac-minetest/basic_machines/wiki/ball_spawner)
 
 
 ##BASIC OVERVIEW
