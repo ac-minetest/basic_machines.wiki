@@ -1,12 +1,21 @@
 ##LIST OF MACHINES
+
 1 keypad
+
 2 mover
+
 3 distributor
+
 4 detector
+
 5 recycler
+
 6 battery
+
 7 generator
+
 8 enviroment block
+
 9 ball spawner
 
 
