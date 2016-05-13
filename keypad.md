@@ -34,6 +34,10 @@ Uses setup by punch or right click and enter coordinates/advanced settings.
 
 ###use
 
-Just punch ( left click ) keypad, then the target block will be activated.
+1. Just punch ( left click ) keypad, then the target block will be activated.
 
-**keyboard** : to use keypad as keyboard for text input write "@" in "text" field and set any password. Next time keypad is used it will work as text input device.
+2. To **set text** on other nodes ( text shows when you look at node ) just target the node and set nonempty text. Upon activation text will be set. When target node is another keypad, its "text" field will be set. When targets is mover/detector, its "filter" field will be set. To clear "filter" set text to "@".
+
+3. **keyboard** : to use keypad as keyboard for text input write "@" in "text" field and set any password. Next time keypad is used it will work as text input device.
+
+4. advanced **text replacement** : Suppose keypad A is set with text "@some @. text @!" and keypad B is set with text "insertion". Suppose we target A with B and activate B. Then text of keypad A will be set to "some insertion. text insertion!" insertion"
