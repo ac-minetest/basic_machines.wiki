@@ -25,6 +25,19 @@ Basic_machines is a lightweight minetest automation/logic building mod without a
 
 ##BASIC OVERVIEW
 
+###keypad: 
+- puncheable button that can activate machines (repeatedly too), can be used as keyboard, to change labels on blocks, chat to nearby players or change filters in other machines.
+- Can be password protected as well
+- partial compatibility with mesecons mod (you can activate mesecon blocks)
+- respects protection of nodes
+
+
+####Images
+1. Whole field will be harvested upon punch of a keypad
+![mover1](https://github.com/ac-minetest/media/blob/master/basic_machines/keypad1.jpg)
+2. Keypad setup, with empty password anyone can use it just by punching
+![mover1](https://github.com/ac-minetest/media/blob/master/basic_machines/keypad2.jpg)
+
 ###mover: 
 - automation of harvesting/planting tasks with mover. Harvest trees or plants, replant them... or just dig a hole.
 - it can put nodes into or take them from chests
@@ -41,19 +54,6 @@ Basic_machines is a lightweight minetest automation/logic building mod without a
 ![mover1](https://github.com/ac-minetest/media/blob/master/basic_machines/mover1.jpg)
 2.Setup of mover used in harvesting a wheat field
 ![mover2](https://github.com/ac-minetest/media/blob/master/basic_machines/mover2.jpg)
-
-###keypad: 
-- puncheable button that can activate machines (repeatedly too), can be used as keyboard, to change labels on blocks, chat to nearby players or change filters in other machines.
-- Can be password protected as well
-- partial compatibility with mesecons mod (you can activate mesecon blocks)
-- respects protection of nodes
-
-
-####Images
-1. Whole field will be harvested upon punch of a keypad
-![mover1](https://github.com/ac-minetest/media/blob/master/basic_machines/keypad1.jpg)
-2. Keypad setup, with empty password anyone can use it just by punching
-![mover1](https://github.com/ac-minetest/media/blob/master/basic_machines/keypad2.jpg)
 
 ###distributor:
 
@@ -95,3 +95,10 @@ Basic_machines is a lightweight minetest automation/logic building mod without a
 ###enviroment block
 - can set up physics for players near it. Ordinary players are limited, admin has no limits and can set skybox as well
 - can set move speed, jump speed, gravity, sneak
+
+###ball spawner
+- spawns a ball
+- there are 2 types of balls: OFF or ON ( depends how spawner was activated)
+- balls can be moved around with mover in object mode
+- if ball hits an active block it will activate it
+- if ball hits other block it will bounce off it
