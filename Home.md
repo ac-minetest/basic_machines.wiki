@@ -50,16 +50,16 @@ Basic_machines is a lightweight minetest automation/logic building mod without a
 
 
 ####Images
-1. Whole field will be harvested upon punch of a mover
+1. Whole field will be harvested upon punch of a keypad
 ![mover1](https://github.com/ac-minetest/media/blob/master/basic_machines/keypad1.jpg)
 2. Keypad setup, with empty password anyone can use it just by punching
 ![mover1](https://github.com/ac-minetest/media/blob/master/basic_machines/keypad2.jpg)
 
 ###distributor:
 
--can pass input signal to up to 16 outputs, with optional delay
--can negate signal (NOT gate)
--can filter signal (only transmit OFF or only ON)
+- can pass input signal to up to 16 outputs, with optional delay
+- can negate signal (NOT gate)
+- can filter signal (only transmit OFF or only ON)
 1. Distributor setup (2 movers as output), input is another distributor
 ![distributor1](https://github.com/ac-minetest/media/blob/master/basic_machines/distributor1.jpg)
 
