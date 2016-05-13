@@ -57,11 +57,12 @@ Basic_machines is a lightweight minetest automation/logic building mod without a
 - respects protection of nodes
 
 
+
 ####Images
-1.Mover
-![mover1](https://github.com/ac-minetest/media/blob/master/basic_machines/mover1.jpg)
-2.Setup of mover used in harvesting a wheat field
-![mover2](https://github.com/ac-minetest/media/blob/master/basic_machines/mover2.jpg)
+1. Mover can be used to harvest farms and insert harvest into chest
+![keypad1](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/mover_1.jpg)
+2. Mover is used to plant flowers from chest onto field
+![keypad2](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/mover_2.jpg)
 
 ###distributor:
 
