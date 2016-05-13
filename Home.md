@@ -88,8 +88,11 @@ Basic_machines is a lightweight minetest automation/logic building mod without a
 - you can use any furnace fuel to generate power or special power cells, provided by separate generator block
 - if you put furnace on top of battery and activate it, furnace will run without needing any other fuel. By upgrading battery furnace will additionaly gain smelting speed boost
 
-1. battery
+1. battery powering mover 
 ![keypad1](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/battery_1.jpg)
+2. Here one battery powers 7 movers and runs one furnace
+![keypad1](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/battery_2.jpg)
+
 
 ###generator
 - slowly (1 per 20 seconds) generates power cells, used in recharging battery
