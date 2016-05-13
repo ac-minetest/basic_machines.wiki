@@ -16,6 +16,7 @@ Uses setup by punch or right click and enter coordinates/advanced settings.
 
 **Setup by punch**:
 
+Right after placing it punch setup and follow instructions that appear in **chat** :
 1. punch keypad
 2. punch target
 
