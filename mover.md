@@ -33,4 +33,6 @@ This will allow for simple harvesting or simple digging. For more advanced opera
 
 - filter: if set then only objects with name matching the filter will be moved. For nodes filter can be entered manually (example: "default:cobble" for cobble node) or set by dropping the node inside inventory right to "filter" field and exiting setup by pressing escape.
 
+- upgrade: upgrade inventory can contain mese blocks or diamond blocks. Number of blocks defines level of upgrade. Upgrade increases range of operation and decreases operation costs. When admin places mover the upgrade level is set to -1, meaning operations will require no fuel.
+
 ###use
