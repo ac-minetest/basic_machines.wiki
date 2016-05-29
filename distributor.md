@@ -1,6 +1,6 @@
 ##Distributor
 
-Distributor is used to better organize how your machines work together.
+Distributor is used to better organize how your machines work together - by distributing signal from one source to many targets.
 
 ###crafting
 
