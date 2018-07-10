@@ -1,10 +1,10 @@
-##BASIC MACHINES
+## BASIC MACHINES
 
 Basic_machines is a lightweight minetest automation/logic building mod without a lot of background processing. Depends only on default game (minetest 0.4.14 +).
 
-##LIST OF MACHINES
+## LIST OF MACHINES
 
-###Basic nodes
+### Basic nodes
 
 1 [keypad](https://github.com/ac-minetest/basic_machines/wiki/keypad)
 
@@ -20,7 +20,7 @@ Basic_machines is a lightweight minetest automation/logic building mod without a
 
 7 [clock generator](https://github.com/ac-minetest/basic_machines/wiki/clockgen)
 
-###Extra nodes:
+### Extra nodes:
 
 8 [recycler](https://github.com/ac-minetest/basic_machines/wiki/recycler)
 
@@ -33,9 +33,9 @@ Basic_machines is a lightweight minetest automation/logic building mod without a
 12 [ball spawner](https://github.com/ac-minetest/basic_machines/wiki/ball_spawner)
 
 
-##BASIC OVERVIEW
+## BASIC OVERVIEW
 
-###keypad: 
+### keypad: 
 - puncheable button that can activate machines (repeatedly too), can be used as keyboard, to change labels on blocks, chat to nearby players or change filters in other machines.
 - Can be password protected as well
 - partial compatibility with mesecons mod (you can activate mesecon blocks)
@@ -46,7 +46,7 @@ Basic_machines is a lightweight minetest automation/logic building mod without a
 2. Keypad can be used to activate other machines, here it opens/closes door
 ![keypad2](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/keypad_2.jpg)
 
-###mover: 
+### mover: 
 - automation of harvesting/planting tasks with mover. Harvest trees or plants, replant them... or just dig a hole.
 - it can put nodes into or take them from chests
 - it can move items between 2 nodes with inventory ( for example from furnace to chest)
@@ -62,7 +62,7 @@ Basic_machines is a lightweight minetest automation/logic building mod without a
 ![keypad2](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/mover_2.jpg)
 
 
-###distributor:
+### distributor:
 
 - can pass input signal to up to 16 outputs, with optional delay
 - can negate signal (NOT gate)
@@ -74,7 +74,7 @@ Basic_machines is a lightweight minetest automation/logic building mod without a
 2. Here 2 distributors open door and turn on the light, then after delay the door closes and light turns off.
 ![keypad2](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/distributor_2.jpg)
 
-###detector:
+### detector:
 - can detect nodes, players, objects, text on nodes, light levels
 - can detect nodes in 2 positions at once and perform OR, AND operation
 - as a response it can activate machines or pass name of detected objects to keypad
@@ -85,7 +85,7 @@ Basic_machines is a lightweight minetest automation/logic building mod without a
 2. Detector working as a logic OR gate, detecting when at least one of two doors (1,1) is open and activating light (2)
 ![keypad2](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/detector_2.jpg)
 
-###battery
+### battery
 - powers machines using builting power generator, its upgradable for larger capacity and power output
 - you can use any furnace fuel to generate power or special power cells, provided by separate generator block
 - if you put furnace on top of battery and activate it, furnace will run without needing any other fuel. By upgrading battery furnace will additionaly gain smelting speed boost
@@ -96,47 +96,47 @@ Basic_machines is a lightweight minetest automation/logic building mod without a
 ![keypad1](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/battery_2.jpg)
 
 
-###generator
+### generator
 - slowly (1 per 20 seconds) generates power cells, used in recharging battery
 - with upgrades it generates better power cells (upgrade 20: power blocks, upgrade 99: power rods)
 
 1. generator
 ![keypad1](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/generator.jpg)
 
-###clock generator
+### clock generator
 - once per 5 seconds it activates the machine on top of it
 
 1. clock generator
 ![keypad1](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/clockgen.jpg)
 
-###recycler: 
+### recycler: 
 - will give you back ingredients used to create item with some loss
 - requires fuel/battery for operation
 
 1. recycler
 ![keypad1](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/recycler.jpg)
 
-###grinder: 
+### grinder: 
 - processes materials for more efficient mining
 - can grind metals/mese/diamond to dust, can grind cobble->gravel->dirt or stone->sand
 
 1. grinder
 ![keypad1](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/grinder.jpg)
 
-###autocrafter: 
+### autocrafter: 
 - automate crafting by just providing materials
 
 1. autocrafter
 ![keypad1](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/autocrafter.jpg)
 
-###enviroment block
+### enviroment block
 - can set up physics for players near it. Ordinary players are limited, admin has no limits and can set skybox as well
 - can set move speed, jump speed, gravity, sneak
 
 1. enviro
 ![keypad1](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/enviro.jpg)
 
-###ball spawner
+### ball spawner
 - spawns a ball
 - there are 2 types of balls: OFF or ON ( depends how spawner was activated)
 - balls can be moved around with mover in object mode
