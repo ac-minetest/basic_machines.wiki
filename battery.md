@@ -6,6 +6,9 @@ Battery can power machines and furnace.
 
 ![battery](https://raw.githubusercontent.com/ac-minetest/media/master/basic_machines/battery/battery_craft.jpg)
 
-###setup and use
+###setup 
+place battery under machine you wish to power (furnace, grinder, recycler) or put it 1 block near mover to power it.
 
-To power furnace put battery under furnace and activate battery. If there is power available furnace will start cooking. Upgrading the battery will speed up cooking but it will increase power usage.
+###use
+Activate the machine you want to use with signal. If you want to power furnace you need to activate the battery.
+You can upgrade battery with diamondblocks ( more power) or mese blocks (larger energy storage).
